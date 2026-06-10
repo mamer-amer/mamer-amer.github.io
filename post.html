@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blog — Muhammad Amer</title>
+<meta name="description" content="System design and software engineering writing by Muhammad Amer — distributed systems, event-driven architecture, caching, and real-time platforms." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%230d1b30' stroke='%23ffb454' stroke-width='6'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='%237dd3fc' font-family='monospace'>MA</text></svg>" />
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="nav-inner">
+    <a class="logo" href="index.html"><span class="dot" aria-hidden="true"></span>muhammad@amer:~$</a>
+    <button id="navToggle" aria-label="Toggle menu">menu</button>
+    <div class="nav-links">
+      <a href="index.html#about">.about</a>
+      <a href="index.html#experience">.experience</a>
+      <a href="index.html#blog">.blog</a>
+      <a class="cta" href="resume/Muhammad_Amer_Resume.pdf" download>Download Resume</a>
+    </div>
+    <div id="scrollProgress" aria-hidden="true"></div>
+  </div>
+</nav>
+
+<main class="wrap post-page" id="postMount"><!-- rendered from assets/js/blog-data.js --></main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Muhammad Amer · Karachi, PK</span>
+    <span><a href="index.html#blog">← all posts</a></span>
+  </div>
+</footer>
+
+<script src="assets/js/blog-data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

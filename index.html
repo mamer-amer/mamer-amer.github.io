@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muhammad Amer — Senior Software Engineer · Java · Distributed Systems · AWS</title>
+<meta name="description" content="Muhammad Amer is a Senior Software Engineer specializing in Java, Spring Boot, microservices, event-driven architecture and AWS. 7+ years building distributed systems in production." />
+<meta property="og:title" content="Muhammad Amer — Senior Software Engineer" />
+<meta property="og:description" content="Java · Distributed Systems · AWS · Event-Driven Architecture. Portfolio, system-design writing, and resume." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%230d1b30' stroke='%23ffb454' stroke-width='6'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='%237dd3fc' font-family='monospace'>MA</text></svg>" />
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="nav-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>muhammad@amer:~$</a>
+    <button id="navToggle" aria-label="Toggle menu">menu</button>
+    <div class="nav-links">
+      <a href="#about">.about</a>
+      <a href="#skills">.skills</a>
+      <a href="#experience">.experience</a>
+      <a href="#projects">.projects</a>
+      <a href="#blog">.blog</a>
+      <a class="cta" href="resume/Muhammad_Amer_Resume.pdf" download>Download Resume</a>
+    </div>
+    <div id="scrollProgress" aria-hidden="true"></div>
+  </div>
+</nav>
+
+<!-- ============ HERO: living architecture diagram ============ -->
+<header class="hero" id="top">
+  <canvas id="systemCanvas" aria-hidden="true"></canvas>
+  <div class="wrap hero-content">
+    <span class="kicker">SENIOR SOFTWARE ENGINEER · KARACHI, PK</span>
+    <h1>Muhammad Amer builds systems that <span class="accent">stay up.</span></h1>
+    <p class="hero-sub">7+ years designing and scaling <strong>Java &amp; Spring Boot</strong> distributed systems on <strong>AWS</strong> — event-driven microservices, real-time platforms, and fintech-grade reliability. The diagram behind this text? That's a day at work.</p>
+    <div class="term" role="status"><span class="prompt">$&nbsp;</span><span id="termText"></span><span class="caret" aria-hidden="true"></span></div>
+    <div class="hero-actions">
+      <a class="btn btn-amber" href="#projects">See the work ↓</a>
+      <a class="btn btn-ghost" href="#blog">Read the blog</a>
+      <a class="btn btn-ghost" href="resume/Muhammad_Amer_Resume.pdf" download>Resume (PDF)</a>
+    </div>
+  </div>
+  <div class="scroll-hint">SCROLL</div>
+</header>
+
+<!-- ============ METRICS ============ -->
+<section aria-label="Key metrics" style="padding-top:0">
+  <div class="wrap">
+    <div class="metrics reveal">
+      <div class="metric"><div class="num"><span data-count="75">0</span><em>%</em></div><div class="lbl">performance gain on real-time platform</div></div>
+      <div class="metric"><div class="num"><span data-count="90">0</span><em>%</em></div><div class="lbl">deployment time reduction via CI/CD</div></div>
+      <div class="metric"><div class="num"><span data-count="40">0</span><em>%</em></div><div class="lbl">user adoption increase, bilingual regions</div></div>
+      <div class="metric"><div class="num"><span data-count="90">0</span><em>%+</em></div><div class="lbl">test coverage maintained across services</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-label">about</span>
+      <h2>Engineer first. Architect by necessity.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm a Senior Software Engineer (Staff Software Consultant at <strong>10Pearls</strong>) who has spent 7+ years shipping production systems across <strong>fintech, e-learning, and enterprise SaaS</strong> — fixed-income trading platforms, digital wallets, and a distributed education platform serving real-time video to classrooms.</p>
+        <p>My home turf is the <strong>JVM and AWS</strong>: Spring Boot microservices, event-driven pipelines on EventBridge/SQS, serverless Lambda processing, Redis caching, and PostgreSQL with zero-downtime Liquibase migrations. I care about the unglamorous things that keep systems honest — idempotency, circuit breakers, observability, and 90%+ test coverage.</p>
+        <p>Lately I've been building <strong>AI-powered features</strong> in production: live transcription and LLM summaries with AWS Transcribe + Bedrock, voice biometric auth with vector search on Pinecone, and agentic automation workflows with n8n. I write about all of it in the <a href="#blog">blog</a> below.</p>
+        <p>When I'm not shipping, I'm pursuing AWS certifications (Solutions Architect Associate, Cloud Practitioner, ML Specialty) and deep-learning coursework — because the systems I want to build next are smarter than the ones I build today.</p>
+      </div>
+      <aside class="spec-card reveal" aria-label="Quick facts">
+        <h3>// SPEC SHEET</h3>
+        <div class="spec-row"><span class="k">role</span><span class="v">Sr. Software Engineer</span></div>
+        <div class="spec-row"><span class="k">company</span><span class="v">10Pearls</span></div>
+        <div class="spec-row"><span class="k">experience</span><span class="v">7+ years</span></div>
+        <div class="spec-row"><span class="k">core</span><span class="v">Java · Spring Boot</span></div>
+        <div class="spec-row"><span class="k">cloud</span><span class="v">AWS (serverless-heavy)</span></div>
+        <div class="spec-row"><span class="k">frontend</span><span class="v">Angular · React</span></div>
+        <div class="spec-row"><span class="k">degree</span><span class="v">BSCS, Univ. of Karachi</span></div>
+        <div class="spec-row"><span class="k">location</span><span class="v">Karachi, PK (remote-ready)</span></div>
+        <div class="spec-row"><span class="k">status</span><span class="v" style="color:#6ee7a8">open to opportunities</span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-label">skills</span>
+      <h2>The toolbox, organized by what it's for.</h2>
+      <p class="sec-sub">Tools are interchangeable; the categories of problems aren't. Here's what I reach for, and why.</p>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-card reveal">
+        <h3><span class="glyph">{}</span>Backend Core</h3>
+        <p class="blurb">The engine room — services that handle money, media, and load.</p>
+        <div class="chips"><span class="chip">Java 8–21</span><span class="chip">Spring Boot</span><span class="chip">Spring MVC</span><span class="chip">Spring Security</span><span class="chip">Python</span><span class="chip">gRPC</span><span class="chip">REST / OpenAPI</span><span class="chip">WebSocket</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h3><span class="glyph">⇄</span>Microservices &amp; Events</h3>
+        <p class="blurb">Decoupling teams and absorbing spikes without losing messages.</p>
+        <div class="chips"><span class="chip">API Gateway</span><span class="chip">Service Discovery</span><span class="chip">Resilience4j</span><span class="chip">Saga Pattern</span><span class="chip">EventBridge</span><span class="chip">SQS / SNS</span><span class="chip">RabbitMQ</span><span class="chip">DDD</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h3><span class="glyph">☁</span>AWS Cloud</h3>
+        <p class="blurb">Serverless-first where it fits, containers where it doesn't.</p>
+        <div class="chips"><span class="chip">Lambda</span><span class="chip">EC2 / ECS</span><span class="chip">S3 + CloudFront</span><span class="chip">Chime SDK</span><span class="chip">Transcribe</span><span class="chip">Bedrock</span><span class="chip">CloudWatch + RUM</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h3><span class="glyph">⛁</span>Data &amp; Persistence</h3>
+        <p class="blurb">Source-of-truth discipline with speed where users feel it.</p>
+        <div class="chips"><span class="chip">PostgreSQL</span><span class="chip">Hibernate / JPA</span><span class="chip">Redis</span><span class="chip">Liquibase</span><span class="chip">Pinecone (vector)</span><span class="chip">SQL</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h3><span class="glyph">▢</span>Frontend</h3>
+        <p class="blurb">Interfaces that survive low connectivity and high expectations.</p>
+        <div class="chips"><span class="chip">Angular</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Redux / NgRx</span><span class="chip">IndexedDB</span><span class="chip">Shared component libs</span></div>
+      </div>
+      <div class="skill-card reveal">
+        <h3><span class="glyph">∞</span>Quality, DevOps &amp; AI</h3>
+        <p class="blurb">Ship fast, sleep well, automate the boring parts.</p>
+        <div class="chips"><span class="chip">JUnit / Mockito · TDD</span><span class="chip">Jenkins</span><span class="chip">GitHub Actions</span><span class="chip">Docker</span><span class="chip">SonarQube</span><span class="chip">Sentry</span><span class="chip">n8n + LLM workflows</span><span class="chip">OAuth2 / JWT</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-label">experience</span>
+      <h2>Seven years, four companies, zero "it works on my machine."</h2>
+    </div>
+    <div class="timeline">
+
+      <div class="t-item current reveal">
+        <span class="t-when">MAY 2022 — PRESENT</span>
+        <h3 class="t-role">Staff Software Consultant</h3>
+        <div class="t-org">10Pearls · Karachi</div>
+        <div class="t-body">
+          <div class="t-proj">
+            <h4>Distributed E-Learning &amp; Communication Platform</h4>
+            <ul>
+              <li>Architected a SaaS platform across <strong>5+ Spring Boot microservices</strong> with AWS Lambda, SQS and SNS, on Clean Architecture and SOLID principles.</li>
+              <li>Shipped real-time video/voice via <strong>AWS Chime SDK + WebSocket</strong> — 75% performance improvement, 3× daily call volume in 6 months.</li>
+              <li>Built AI live captions, transcriptions and summaries with <strong>AWS Transcribe + Bedrock</strong>; voice-biometric auth on Pinecone reduced unauthorized access by 60%.</li>
+              <li>Centralized eventing via EventBridge/SQS — 70% less redundant code, 45% better throughput; CloudWatch RUM + Sentry cut system errors 35%.</li>
+            </ul>
+          </div>
+          <div class="t-proj">
+            <h4>Fixed Income Trading Platform</h4>
+            <ul>
+              <li>Engineered real-time price-feed handling for complex financial instruments with Java, Spring Boot and Spring MVC.</li>
+              <li>Cut API latency with <strong>CompletableFuture</strong> async order processing; OAuth2/JWT RBAC across trading-desk and compliance roles.</li>
+            </ul>
+          </div>
+          <div class="t-proj">
+            <h4>Digital Wallet Application</h4>
+            <ul>
+              <li>Built fund-transfer, ledger and balance microservices with <strong>Resilience4j</strong> circuit breakers; Redis caching slashed DB load at peak volume.</li>
+              <li>Published a shared React component library (−25% frontend duplication); 90%+ JUnit/Mockito coverage across all wallet services.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-item reveal">
+        <span class="t-when">APR 2021 — APR 2022</span>
+        <h3 class="t-role">Software Developer — Java</h3>
+        <div class="t-org">Contour Software (Constellation Software Inc.) · Karachi</div>
+        <div class="t-body">
+          <ul>
+            <li>Ran a multi-tenant SaaS platform serving thousands of clients across advertising ops, vendor coordination and sales reporting.</li>
+            <li>Built serverless Lambda + SQS/EventBridge CRM workflows; Jenkins + GitHub Actions CI/CD with Docker cut deployment time <strong>90%</strong>.</li>
+            <li>Migrated legacy modules to Angular + TypeScript; raised automated test coverage from 60% to <strong>90%</strong>; S3 + CloudFront cut storage costs and sped delivery.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="t-item reveal">
+        <span class="t-when">AUG 2020 — APR 2021</span>
+        <h3 class="t-role">Software Engineer</h3>
+        <div class="t-org">Cee Solutions · Karachi</div>
+        <div class="t-body">
+          <ul>
+            <li>Built an intelligent chat automation system in Python with real-time SignalR chat — 30% faster resolution times.</li>
+            <li>Implemented Google Maps geofencing for live field-security tracking and automated attendance verification.</li>
+            <li>Optimized a high-volume logistics dashboard with server-side pagination, lazy loading and Charts.js.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="t-item reveal">
+        <span class="t-when">FEB 2019 — JUN 2020</span>
+        <h3 class="t-role">Associate Software Engineer</h3>
+        <div class="t-org">Stepway Solutions · Karachi</div>
+        <div class="t-body">
+          <ul>
+            <li>Developed a modular learning management platform with course creation, user management and NgRx state management.</li>
+            <li>Integrated Stripe payments for secure course-fee processing on a responsive Angular portal.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-label">projects</span>
+      <h2>Side projects: automating my own job.</h2>
+      <p class="sec-sub">Personal builds in agentic AI and workflow automation — the kind of tooling that quietly saves a team hours every week.</p>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-card reveal">
+        <span class="tag">AUTOMATION · n8n · GITHUB API · SLACK API</span>
+        <h3>n8n PR Organizer</h3>
+        <p>A workflow that watches GitHub pull requests, classifies them by metadata and content, auto-applies priority labels (critical → low), and posts structured Slack digests to the engineering channel. Manual PR triage: eliminated. Review visibility: way up.</p>
+        <div class="stack"><span class="chip">n8n</span><span class="chip">Webhooks</span><span class="chip">GitHub API</span><span class="chip">Slack API</span></div>
+      </div>
+      <div class="proj-card reveal">
+        <span class="tag">AGENTIC AI · NL→SQL · LLM</span>
+        <h3>@dbbot — AI Slack Analytics Bot</h3>
+        <p>Mention @dbbot in Slack with a plain-English question; an n8n workflow converts it to SQL via Groq (Llama 3), validates the query as read-only, runs it against PostgreSQL, and replies with live results in-thread. Non-technical stakeholders query production data without writing a line of SQL.</p>
+        <div class="stack"><span class="chip">n8n</span><span class="chip">Groq · Llama 3</span><span class="chip">PostgreSQL</span><span class="chip">Slack API</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section id="blog">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-label">writing</span>
+      <h2>Field notes on system design.</h2>
+      <p class="sec-sub">Patterns, failure modes, and hard-won fixes from running distributed systems in production — written for engineers who are about to hit the same walls.</p>
+    </div>
+    <div class="blog-grid" id="blogGrid"><!-- rendered from assets/js/blog-data.js --></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <span class="sec-label" style="display:block">contact</span>
+      <h2>Let's build something that stays up.</h2>
+      <p>Whether it's a distributed system that needs scaling, a team that needs a senior engineer, or just a system-design question — my inbox is open.</p>
+      <div class="contact-links">
+        <a class="btn btn-amber" href="mailto:amer.rasool121@gmail.com">amer.rasool121@gmail.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/themuhammadamer/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/mamer-amer" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn btn-ghost" href="resume/Muhammad_Amer_Resume.pdf" download>Resume (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Muhammad Amer · Karachi, PK</span>
+    <span>built like the systems I ship: <a href="#top">no downtime ↑</a></span>
+  </div>
+</footer>
+
+<script src="assets/js/blog-data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
